@@ -1,0 +1,1051 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <title>CIMEM - Cronograma Completo 2026</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <link href="img/favicon.ico" rel="icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="css/style.css" rel="stylesheet">
+    
+    <link href="css/cronograma.css" rel="stylesheet">
+    <link href="css/header.css" rel="stylesheet">
+</head>
+
+<body>
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+
+
+    <!-- Navbar Start -->
+    <div id="header-container" class="menu-animado shadow-sm"></div>
+    <!-- Navbar Fin -->
+    <!-- FONDO PLAN ANUAL -->
+
+    <div class="container-fluid py-5 mb-0 page-header" style="background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('img/planificacion.jpg') center/cover no-repeat;">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 text-center">
+                    <h1 class="display-3 text-white animated slideInDown">Plan Anual 2026</h1>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb justify-content-center mb-0">
+                            <li class="breadcrumb-item"><a class="text-white" href="index.html" style="text-decoration: none; opacity: 0.8; transition: opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'">Inicio</a></li>
+                            <li class="breadcrumb-item text-white active" aria-current="page" style="color: #D7A52A !important; font-weight: bold;">Cronograma Completo</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="stats-bar position-relative">
+        <div class="container position-relative z-index-1">
+            <div class="row g-4 text-center">
+                <div class="col-6 col-md-3 stat-item">
+                    <span class="stat-num d-block fw-bold mb-1">40+</span>
+                    <span class="stat-label text-uppercase fw-medium">Eventos Programados</span>
+                </div>
+                <div class="col-6 col-md-3 stat-item">
+                    <span class="stat-num d-block fw-bold mb-1">12</span>
+                    <span class="stat-label text-uppercase fw-medium">Meses de Actividad</span>
+                </div>
+                <div class="col-6 col-md-3 stat-item">
+                    <span class="stat-num d-block fw-bold mb-1">3</span>
+                    <span class="stat-label text-uppercase fw-medium">Modalidades</span>
+                </div>
+                <div class="col-6 col-md-3 stat-item border-end-0"> <span class="stat-num d-block fw-bold mb-1">2026</span>
+                    <span class="stat-label text-uppercase fw-medium">Plan Anual CIMEM</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARRUSEL DE FECHAS -->
+
+    <div class="month-tabs">
+        <div class="container position-relative py-2">
+            
+            <button class="scroll-arrow scroll-left" id="scrollLeftBtn" aria-label="Desplazar a la izquierda">
+                <i class="fa fa-chevron-left"></i>
+            </button>
+
+            <nav class="nav month-nav-scroll" id="monthTabs">
+                <button class="month-tab-btn has-events active" data-month="enero">Enero</button>
+                <button class="month-tab-btn has-events" data-month="febrero">Febrero</button>
+                <button class="month-tab-btn has-events" data-month="marzo">Marzo</button>
+                <button class="month-tab-btn has-events" data-month="abril">Abril</button>
+                <button class="month-tab-btn has-events" data-month="mayo">Mayo</button>
+                <button class="month-tab-btn has-events" data-month="junio">Junio</button>
+                <button class="month-tab-btn has-events" data-month="julio">Julio</button>
+                <button class="month-tab-btn has-events" data-month="agosto">Agosto</button>
+                <button class="month-tab-btn has-events" data-month="septiembre">Septiembre</button>
+                <button class="month-tab-btn has-events" data-month="octubre">Octubre</button>
+                <button class="month-tab-btn has-events" data-month="noviembre">Noviembre</button>
+                <button class="month-tab-btn has-events" data-month="diciembre">Diciembre</button>
+                <button class="month-tab-btn" data-month="all" id="btnAll">
+                    <i class="fa fa-list me-1"></i> Ver Todo
+                </button>
+            </nav>
+
+            <button class="scroll-arrow scroll-right" id="scrollRightBtn" aria-label="Desplazar a la derecha">
+                <i class="fa fa-chevron-right"></i>
+            </button>
+
+        </div>
+    </div>
+    <!-- EVENTS CONTENT -->
+    <div class="container py-5" id="eventsContainer">
+ 
+        <!-- ═══════════ ENERO ═══════════ -->
+        <div class="month-section active" id="section-enero">
+            <div class="section-title-bar">
+                <span class="month-badge">Enero 2026</span>
+                <h2>Enero</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-conferencia">Conferencia</span>
+                            <div class="date-bubble">
+                                <div class="day-num">13</div>
+                                <div class="day-info">
+                                    <span class="day-name">Martes</span>
+                                    <span class="month-name">Enero 2026</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">Día del Ingeniero Electricista Peruano – Ciclo de Conferencias Técnicas</p>
+                            <div class="event-meta">
+                                <div class="meta-item">
+                                    <i class="fa fa-clock"></i>
+                                    <span>07:00 p.m. – 08:30 p.m.</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fa fa-users"></i>
+                                    <span>3 expositores: Ing. Enrique Salazar, Ing. Luis Torres, Ing. Pablo Salazar</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fa fa-laptop"></i>
+                                    <span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Google Meet</span></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">
+                                Ver más información
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+ 
+        <!-- ═══════════ FEBRERO ═══════════ -->
+        <div class="month-section" id="section-febrero">
+            <div class="section-title-bar">
+                <span class="month-badge">Febrero 2026</span>
+                <h2>Febrero</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-conferencia">Conferencia</span>
+                            <div class="date-bubble">
+                                <div class="day-num">24</div>
+                                <div class="day-info">
+                                    <span class="day-name">Martes</span>
+                                    <span class="month-name">Febrero 2026</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">Día del Mecánico Automotriz: Línea de Carrera Automotriz</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-clock"></i><span>07:30 p.m. – 08:30 p.m.</span></div>
+                                <div class="meta-item"><i class="fa fa-user"></i><span>Ing. Percy Ruiz Rodriguez</span></div>
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Google Meet</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-conferencia">Conferencia</span>
+                            <div class="date-bubble">
+                                <div class="day-num">25</div>
+                                <div class="day-info">
+                                    <span class="day-name">Miércoles</span>
+                                    <span class="month-name">Febrero 2026</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">Transición Energética y Desarrollo Sostenible – Caso ciudad Freiburg, Alemania</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-clock"></i><span>07:30 p.m. – 08:30 p.m.</span></div>
+                                <div class="meta-item"><i class="fa fa-user"></i><span>Ing. Nelly Roxana Sovero Lazo</span></div>
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Google Meet</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-conferencia">Conferencia</span>
+                            <div class="date-bubble">
+                                <div class="day-num">26</div>
+                                <div class="day-info">
+                                    <span class="day-name">Jueves</span>
+                                    <span class="month-name">Febrero 2026</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">Tecnología del Gas Natural y GLP – Mejoras en diseño de cocinas semi industriales</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-clock"></i><span>07:30 p.m. – 09:30 p.m.</span></div>
+                                <div class="meta-item"><i class="fa fa-user"></i><span>Ing. Merado Ponce Piminchumo</span></div>
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Google Meet</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-conferencia">Conferencia</span>
+                            <div class="date-bubble">
+                                <div class="day-num">27</div>
+                                <div class="day-info">
+                                    <span class="day-name">Viernes</span>
+                                    <span class="month-name">Febrero 2026</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">Eficiencia Energética y Continuidad Operativa para impulsar proyectos de B.T.</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-clock"></i><span>07:00 p.m. – 09:00 p.m.</span></div>
+                                <div class="meta-item"><i class="fa fa-user"></i><span>Ing. Daniel Alfonso Salas · Auspicia: Industrial MV</span></div>
+                                <div class="meta-item"><i class="fa fa-map-marker-alt"></i><span><span class="via-pill via-presencial"><i class="fa fa-building"></i> Auditorio CECAP</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+ 
+        <!-- ═══════════ MARZO ═══════════ -->
+        <div class="month-section" id="section-marzo">
+            <div class="section-title-bar">
+                <span class="month-badge">Marzo 2026</span>
+                <h2>Marzo</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-conferencia">Conferencia</span>
+                            <div class="date-bubble">
+                                <div class="day-num">16</div>
+                                <div class="day-info"><span class="day-name">Lunes</span><span class="month-name">Marzo 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">Ingeniería que Ilumina el Futuro: La Revolución Energética que ya comenzó</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-clock"></i><span>07:30 p.m. – 09:00 p.m.</span></div>
+                                <div class="meta-item"><i class="fa fa-user"></i><span>Ing. Francisco Esquivel Ventura</span></div>
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Google Meet</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="https://bit.ly/LUN-16-IIF" target="_blank" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-conferencia">Conferencia</span>
+                            <div class="date-bubble">
+                                <div class="day-num">17</div>
+                                <div class="day-info"><span class="day-name">Martes</span><span class="month-name">Marzo 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">Arquitectura de la Eficiencia: Diseño e Integración de Sistemas Renovables de Alto Rendimiento</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-clock"></i><span>07:30 p.m. – 09:00 p.m.</span></div>
+                                <div class="meta-item"><i class="fa fa-user"></i><span>Ing. Francisco Esquivel Ventura</span></div>
+                                <div class="meta-item"><i class="fa fa-map-marker-alt"></i><span><span class="via-pill via-presencial"><i class="fa fa-building"></i> Auditorio CECAP</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-conferencia">Conferencia</span>
+                            <div class="date-bubble">
+                                <div class="day-num">26</div>
+                                <div class="day-info"><span class="day-name">Jueves</span><span class="month-name">Marzo 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">Gestión de Proyectos Multidisciplinarios, la Seguridad y Salud en el Trabajo</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-clock"></i><span>08:30 p.m. – 09:30 p.m.</span></div>
+                                <div class="meta-item"><i class="fa fa-user"></i><span>Ing. Brian Arián Vásquez Bazán</span></div>
+                                <div class="meta-item"><i class="fa fa-map-marker-alt"></i><span><span class="via-pill via-presencial"><i class="fa fa-building"></i> Sala Múltiple 3er Piso</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="https://bit.ly/JUE-26-GPMS" target="_blank" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+ 
+        <!-- ═══════════ ABRIL ═══════════ -->
+        <div class="month-section" id="section-abril">
+            <div class="section-title-bar">
+                <span class="month-badge">Abril 2026</span>
+                <h2>Abril</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-conferencia">Conferencia</span>
+                            <div class="date-bubble">
+                                <div class="day-num">09</div>
+                                <div class="day-info"><span class="day-name">Jueves</span><span class="month-name">Abril 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">Sistema Nacional de Programación Multianual y Gestión de Inversiones (SNPMyGI)</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-clock"></i><span>07:30 p.m. – 08:30 p.m.</span></div>
+                                <div class="meta-item"><i class="fa fa-user"></i><span>Mg. Maria del Carmen Hinostroza Leon</span></div>
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Zoom</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="https://bit.ly/JUE-09-SPG" target="_blank" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-conferencia">Conferencia</span>
+                            <div class="date-bubble">
+                                <div class="day-num">22</div>
+                                <div class="day-info"><span class="day-name">Miércoles</span><span class="month-name">Abril 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">El Futuro de la Automatización: Industria 4.0 e IIoT</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-clock"></i><span>07:00 p.m. – 08:30 p.m.</span></div>
+                                <div class="meta-item"><i class="fa fa-user"></i><span>Ing. Suiler Altamirano Ruiz</span></div>
+                                <div class="meta-item"><i class="fa fa-map-marker-alt"></i><span><span class="via-pill via-presencial"><i class="fa fa-building"></i> Sala Múltiple 3er Piso</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-celebracion">Celebración</span>
+                            <div class="date-bubble">
+                                <div class="day-num">25</div>
+                                <div class="day-info"><span class="day-name">Sábado</span><span class="month-name">Abril 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">Día del Ingeniero Mecánico Electricista – Celebración Central</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-user"></i><span>Ing. Roberto Tantalean Chimu</span></div>
+                                <div class="meta-item"><i class="fa fa-map-marker-alt"></i><span><span class="via-pill via-presencial"><i class="fa fa-building"></i> Auditorio CIP</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-conferencia">Conferencia</span>
+                            <div class="date-bubble">
+                                <div class="day-num">28</div>
+                                <div class="day-info"><span class="day-name">Martes</span><span class="month-name">Abril 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">Día Mundial sobre Seguridad y Salud en el Trabajo</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Zoom</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+ 
+        <!-- ═══════════ MAYO ═══════════ -->
+        <div class="month-section" id="section-mayo">
+            <div class="section-title-bar">
+                <span class="month-badge">Mayo 2026</span>
+                <h2>Mayo</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-otro">MECELEC / Mecatrónica</span>
+                            <div class="date-bubble">
+                                <div class="day-num">06</div>
+                                <div class="day-info"><span class="day-name">Miércoles</span><span class="month-name">Mayo 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">MECELEC – Mecatrónica (Sesión 1)</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Google Meet</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-otro">MECELEC / Mecatrónica</span>
+                            <div class="date-bubble">
+                                <div class="day-num">13</div>
+                                <div class="day-info"><span class="day-name">Miércoles</span><span class="month-name">Mayo 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">MECELEC – Mecatrónica (Sesión 2)</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Google Meet</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-seminario">Seminario</span>
+                            <div class="date-bubble">
+                                <div class="day-num">16</div>
+                                <div class="day-info"><span class="day-name">Sábado</span><span class="month-name">Mayo 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">Seminario Tarde (Por confirmar)</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-info-circle"></i><span>Detalles próximamente</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-otro">MECELEC / Mecatrónica</span>
+                            <div class="date-bubble">
+                                <div class="day-num">20</div>
+                                <div class="day-info"><span class="day-name">Miércoles</span><span class="month-name">Mayo 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">MECELEC – Mecatrónica (Sesión 3)</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Google Meet</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-celebracion">Celebración</span>
+                            <div class="date-bubble">
+                                <div class="day-num">30</div>
+                                <div class="day-info"><span class="day-name">Sábado</span><span class="month-name">Mayo 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">Día del Ingeniero Mecánico – Celebración Central (12:00 pm)</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-user"></i><span>Ing. Percy Ruiz Rodriguez</span></div>
+                                <div class="meta-item"><i class="fa fa-map-marker-alt"></i><span><span class="via-pill via-presencial"><i class="fa fa-building"></i> Auditorio CIP</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+ 
+        <!-- ═══════════ JUNIO ═══════════ -->
+        <div class="month-section" id="section-junio">
+            <div class="section-title-bar">
+                <span class="month-badge">Junio 2026</span>
+                <h2>Junio</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-otro">Semana</span>
+                            <div class="date-bubble">
+                                <div class="day-num">01</div>
+                                <div class="day-info"><span class="day-name">Lunes</span><span class="month-name">Junio 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">Semana de los 13 Capítulos</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-info-circle"></i><span>Detalles próximamente</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-seminario">Seminario</span>
+                            <div class="date-bubble">
+                                <div class="day-num">20</div>
+                                <div class="day-info"><span class="day-name">Sábado</span><span class="month-name">Junio 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">Seminario Tarde (Por confirmar)</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-info-circle"></i><span>Detalles próximamente</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-otro">MECELEC / Mecatrónica</span>
+                            <div class="date-bubble">
+                                <div class="day-num">24</div>
+                                <div class="day-info"><span class="day-name">Miércoles</span><span class="month-name">Junio 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">MECELEC – Mecatrónica</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Google Meet</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+ 
+        <!-- ═══════════ JULIO ═══════════ -->
+        <div class="month-section" id="section-julio">
+            <div class="section-title-bar">
+                <span class="month-badge">Julio 2026</span>
+                <h2>Julio</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-celebracion">Celebración</span>
+                            <div class="date-bubble">
+                                <div class="day-num">04</div>
+                                <div class="day-info"><span class="day-name">Sábado</span><span class="month-name">Julio 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">Día del Ingeniero Mecatrónico – Celebración Central (2 de julio)</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-user"></i><span>Lucio Pedro Corcuera Cisneros</span></div>
+                                <div class="meta-item"><i class="fa fa-map-marker-alt"></i><span><span class="via-pill via-presencial"><i class="fa fa-building"></i> Auditorio CIP</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-otro">MECELEC / Mecatrónica</span>
+                            <div class="date-bubble">
+                                <div class="day-num">15</div>
+                                <div class="day-info"><span class="day-name">Miércoles</span><span class="month-name">Julio 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">MECELEC – Mecatrónica (Sesión 1)</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Google Meet</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-otro">MECELEC / Mecatrónica</span>
+                            <div class="date-bubble">
+                                <div class="day-num">22</div>
+                                <div class="day-info"><span class="day-name">Miércoles</span><span class="month-name">Julio 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">MECELEC – Mecatrónica (Sesión 2)</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Google Meet</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+ 
+        <!-- ═══════════ AGOSTO ═══════════ -->
+        <div class="month-section" id="section-agosto">
+            <div class="section-title-bar">
+                <span class="month-badge">Agosto 2026</span>
+                <h2>Agosto</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-otro">MECELEC / Mecatrónica</span>
+                            <div class="date-bubble">
+                                <div class="day-num">05</div>
+                                <div class="day-info"><span class="day-name">Miércoles</span><span class="month-name">Agosto 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">MECELEC – Mecatrónica (Sesión 1)</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Google Meet</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-otro">MECELEC / Mecatrónica</span>
+                            <div class="date-bubble">
+                                <div class="day-num">12</div>
+                                <div class="day-info"><span class="day-name">Miércoles</span><span class="month-name">Agosto 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">MECELEC – Mecatrónica (Sesión 2)</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Google Meet</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-simposio">Simposio</span>
+                            <div class="date-bubble">
+                                <div class="day-num">22</div>
+                                <div class="day-info"><span class="day-name">Sábado</span><span class="month-name">Agosto 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">Simposio Mecánica 01</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Google Meet</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+ 
+        <!-- ═══════════ SEPTIEMBRE ═══════════ -->
+        <div class="month-section" id="section-septiembre">
+            <div class="section-title-bar">
+                <span class="month-badge">Septiembre 2026</span>
+                <h2>Septiembre</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-otro">MECELEC / Mecatrónica</span>
+                            <div class="date-bubble">
+                                <div class="day-num">02</div>
+                                <div class="day-info"><span class="day-name">Miércoles</span><span class="month-name">Sep. 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">MECELEC – Mecatrónica (Sesión 1)</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Google Meet</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-otro">MECELEC / Mecatrónica</span>
+                            <div class="date-bubble">
+                                <div class="day-num">09</div>
+                                <div class="day-info"><span class="day-name">Miércoles</span><span class="month-name">Sep. 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">MECELEC – Mecatrónica (Sesión 2)</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Google Meet</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-simposio">Simposio</span>
+                            <div class="date-bubble">
+                                <div class="day-num">19</div>
+                                <div class="day-info"><span class="day-name">Sábado</span><span class="month-name">Sep. 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">Simposio Mecánica 02</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Google Meet</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-simposio">Simposio</span>
+                            <div class="date-bubble">
+                                <div class="day-num">26</div>
+                                <div class="day-info"><span class="day-name">Sábado</span><span class="month-name">Sep. 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">Simposio Mecánica 03</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Google Meet</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+ 
+        <!-- ═══════════ OCTUBRE ═══════════ -->
+        <div class="month-section" id="section-octubre">
+            <div class="section-title-bar">
+                <span class="month-badge">Octubre 2026</span>
+                <h2>Octubre</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-otro">MECELEC / Mecatrónica</span>
+                            <div class="date-bubble">
+                                <div class="day-num">07</div>
+                                <div class="day-info"><span class="day-name">Miércoles</span><span class="month-name">Oct. 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">MECELEC – Mecatrónica (Sesión 1)</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Google Meet</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-otro">MECELEC / Mecatrónica</span>
+                            <div class="date-bubble">
+                                <div class="day-num">14</div>
+                                <div class="day-info"><span class="day-name">Miércoles</span><span class="month-name">Oct. 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">MECELEC – Mecatrónica (Sesión 2)</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Google Meet</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-simposio">Simposio</span>
+                            <div class="date-bubble">
+                                <div class="day-num">17</div>
+                                <div class="day-info"><span class="day-name">Sábado</span><span class="month-name">Oct. 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">Simposio Mecánica 04</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Google Meet</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-simposio">Simposio</span>
+                            <div class="date-bubble">
+                                <div class="day-num">24</div>
+                                <div class="day-info"><span class="day-name">Sábado</span><span class="month-name">Oct. 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">Simposio Mecánica 05</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-laptop"></i><span><span class="via-pill via-virtual"><i class="fa fa-video"></i> Google Meet</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+ 
+        <!-- ═══════════ NOVIEMBRE ═══════════ -->
+        <div class="month-section" id="section-noviembre">
+            <div class="section-title-bar">
+                <span class="month-badge">Noviembre 2026</span>
+                <h2>Noviembre</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-seminario">Semana Capitular</span>
+                            <div class="date-bubble">
+                                <div class="day-num">21</div>
+                                <div class="day-info"><span class="day-name">Sábado</span><span class="month-name">Nov. 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">Semana Capitular CIMEM</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-map-marker-alt"></i><span><span class="via-pill via-presencial"><i class="fa fa-building"></i> Auditorio CECAP</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+ 
+        <!-- ═══════════ DICIEMBRE ═══════════ -->
+        <div class="month-section" id="section-diciembre">
+            <div class="section-title-bar">
+                <span class="month-badge">Diciembre 2026</span>
+                <h2>Diciembre</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="event-card">
+                        <div class="event-card-header">
+                            <span class="event-type-badge badge-celebracion">Festivo</span>
+                            <div class="date-bubble">
+                                <div class="day-num">11</div>
+                                <div class="day-info"><span class="day-name">Viernes</span><span class="month-name">Dic. 2026</span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-body">
+                            <p class="event-title">CIMEM Festivo – Cena Navideña</p>
+                            <div class="event-meta">
+                                <div class="meta-item"><i class="fa fa-map-marker-alt"></i><span><span class="via-pill via-presencial"><i class="fa fa-building"></i> Auditorio CECAP</span></span></div>
+                            </div>
+                        </div>
+                        <div class="event-card-footer">
+                            <a href="#" class="btn w-100 py-2 text-white fw-bold" style="background:var(--primary);border-radius:10px;">Ver más información</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+ 
+    </div><!-- /eventsContainer -->
+
+    <!-- Footer -->
+    <div id="footer-container"></div>
+
+    <!--<a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>-->
+
+
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <script src="js/main.js"></script>
+    
+    <script src="js/cronograma.js"></script>
+    <script>
+        fetch('footer.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('footer-container').innerHTML = data;
+            });
+    </script>
+    <script>
+        $(document).ready(function(){
+            // Esta línea mágica carga el archivo header.html en el div #header-container
+            $("#header-container").load("header.html");
+        });
+    </script>
+</body>
+
+</html>
